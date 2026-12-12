@@ -1,5 +1,4 @@
 # 📊 Zomato Restaurant Data Analysis (EDA) Project
-
 An exploratory data analysis project using **Python, Pandas, Matplotlib and Seaborn**. It studies 148 Zomato restaurant records to understand ratings, customer votes, cost and online ordering.
 
 ## 📌 Overview
@@ -100,8 +99,6 @@ Zomato-Exploratory-Data-Analysis-Project/
 ## 🚀 Conclusion
 
 This project shows how raw restaurant data can be turned into useful insights with Python, from data cleaning to visualization and recommendations. The results describe this sample of 148 records only, and show associations, not causes.
-
-*Project based on a tutorial by the [WeXllent](https://youtube.com/@c_wexllent) YouTube channel.*
 
 ## 👨‍💻 Author
 
